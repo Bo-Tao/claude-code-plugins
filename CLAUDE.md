@@ -121,6 +121,8 @@ claude plugin validate .                  # marketplace manifest
 claude --plugin-dir ./plugins/{name}      # load locally and exercise in a real session
 ```
 
+CI (`.github/workflows/validate.yml`) runs on every PR and push to `main`: `claude plugin validate` on the marketplace and each plugin, `shellcheck --severity=warning` on every tracked `.sh`, and `.github/scripts/check-plugins.sh`, which checks that `plugin.json` and `marketplace.json` agree on `name` / `version` / `description` / `author`, that every plugin is registered, and that every `.sh` is mode `100755`. Run the script locally from the repo root before pushing.
+
 ## Conventions
 
 - Conventional Commits, with the subject in Chinese after the English type — `feat(otty): 新增 open skill 在 otty 内打开文件与链接`

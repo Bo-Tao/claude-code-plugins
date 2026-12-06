@@ -33,6 +33,8 @@ for app in "$OTTY_APP" "/Applications/Otty.app" "$HOME/Applications/Otty.app"; d
     export OTTY_CLI
 
     # exec keeps stdin intact — the bundled script reads the hook payload from it.
+    # Only the first installed Otty is meant to run, so ending the loop here is intended.
+    # shellcheck disable=SC2093
     exec "$hook" "$state" "$claude_pid" "$3"
 done
 

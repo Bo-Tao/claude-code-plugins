@@ -207,6 +207,16 @@ the plugin wrote, it never writes again for that session.
 inferred from the conversation. For the inferred kind, quote the date or introduce it with `例如` /
 `e.g.` to keep it from being read as a declaration.
 
+## Tests
+
+```bash
+bash plugins/rename-session/tests/run-tests.sh
+```
+
+Regression tests for version-date detection and body cleanup. Each case writes a sample
+transcript, runs the real hook against it with a stub in place of the `claude` CLI, and checks
+the title line it appends. Needs only `bash` and `jq`; no network, no model call.
+
 ## License
 
 MIT

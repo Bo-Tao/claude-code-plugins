@@ -131,6 +131,8 @@ name_with "例如 -> T (example)"                    "$T_PREFIX" "例如 2026091
 name_with "e.g. -> T (example)"                    "$T_PREFIX" "e.g. version 20260915"
 name_with "格式为 -> T (example)"                  "$T_PREFIX" "版本格式为 20260915"
 name_with "inside 「」 -> T"                       "$T_PREFIX" "写成「20260915 版本」这样"
+# Curly quotes are the test input here, not shell quoting.
+# shellcheck disable=SC1111
 name_with "inside “” -> T"                         "$T_PREFIX" "写成“20260915 版本”这样"
 name_with "inside backticks -> T"                  "$T_PREFIX" 'run `ver 20260915 版本` here'
 name_with "inside double quotes -> T"              "$T_PREFIX" 'say "版本 20260915" please'

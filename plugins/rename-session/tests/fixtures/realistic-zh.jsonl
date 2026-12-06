@@ -1,0 +1,7 @@
+{"type":"summary","summary":"old","leafUuid":"x"}
+{"type":"user","isSidechain":false,"timestamp":"2026-03-01T15:30:00.123Z","message":{"role":"user","content":"帮我看看登录页报错"}}
+{"type":"assistant","timestamp":"2026-03-01T15:30:05.000Z","message":{"role":"assistant","content":[{"type":"text","text":"好的，这个是 20260101 版本的问题吗？"}]}}
+{"type":"user","isSidechain":false,"timestamp":"2026-03-01T15:31:00.000Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t1","content":"version 20260202 of foo"}]}}
+{"type":"user","isSidechain":true,"timestamp":"2026-03-01T15:31:10.000Z","message":{"role":"user","content":"子代理：迭代 20260303 的数据"}}
+{"type":"user","isSidechain":false,"timestamp":"2026-03-01T15:32:00.000Z","message":{"role":"user","content":"<local-command-stdout>版本 20260404</local-command-stdout>"}}
+{"type":"user","isSidechain":false,"timestamp":"2026-03-01T15:33:00.000Z","message":{"role":"user","content":[{"type":"text","text":"这是 2026-09-15 版本的需求，按这个版本改"}]}}

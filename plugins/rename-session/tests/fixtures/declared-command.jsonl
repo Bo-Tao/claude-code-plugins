@@ -1,0 +1,2 @@
+{"type":"user","timestamp":"2026-03-01T10:00:00.000Z","message":{"role":"user","content":"<command-message>version</command-message>\n<command-name>/botao:version</command-name>\n<command-args>20261001 帮我改下 README</command-args>"}}
+{"type":"user","timestamp":"2026-03-01T10:05:00.000Z","message":{"role":"user","content":"另外 20261111 版本也要看一下"}}

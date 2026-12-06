@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/prevent-sleep.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/prevent-sleep.sh\"",
             "timeout": 5
           }
         ]
@@ -19,7 +19,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/prevent-sleep.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/prevent-sleep.sh\"",
             "timeout": 5
           }
         ]
@@ -31,7 +31,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/allow-sleep.sh",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/allow-sleep.sh\"",
             "timeout": 5
           }
         ]

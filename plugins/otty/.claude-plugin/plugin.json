@@ -1,6 +1,6 @@
 {
   "name": "otty",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Otty terminal integration: report Claude Code's state as pane badges, and open files, folders or URLs in an Otty split, tab or window",
   "author": {
     "name": "Botao"

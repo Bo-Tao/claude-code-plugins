@@ -8,14 +8,14 @@
   "plugins": [
     {
       "name": "caffeinate",
-      "description": "Prevent Mac from sleeping while Claude Code is running. Automatically manages caffeinate process through session hooks.",
-      "version": "1.0.0",
+      "description": "[Deprecated] Prevent Mac from sleeping while Claude Code is running. Superseded by Claude Code's built-in sleep inhibitor.",
+      "version": "1.0.1",
       "author": {
         "name": "Botao"
       },
       "source": "./plugins/caffeinate",
       "category": "utility",
-      "tags": ["macos", "sleep", "caffeinate", "hooks"]
+      "tags": ["macos", "sleep", "caffeinate", "hooks", "deprecated"]
     },
     {
       "name": "botao",
@@ -31,7 +31,7 @@
     {
       "name": "otty",
       "description": "Otty terminal integration: report Claude Code's state as pane badges, and open files, folders or URLs in an Otty split, tab or window",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Botao"
       },
@@ -42,7 +42,7 @@
     {
       "name": "rename-session",
       "description": "Name every Claude Code session automatically from the conversation so far, prefixed with the session's date — or with a version date when you state one",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Botao"
       },

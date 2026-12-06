@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh idle \"$PPID\"",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh\" idle \"$PPID\"",
             "timeout": 5
           }
         ]
@@ -17,7 +17,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh processing \"$PPID\"",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh\" processing \"$PPID\"",
             "timeout": 5
           }
         ]
@@ -29,7 +29,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh processing \"$PPID\"",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh\" processing \"$PPID\"",
             "timeout": 5
           }
         ]
@@ -41,7 +41,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh processing \"$PPID\"",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh\" processing \"$PPID\"",
             "timeout": 5
           }
         ]
@@ -52,7 +52,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh awaiting \"$PPID\" ctx",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh\" awaiting \"$PPID\" ctx",
             "timeout": 5
           }
         ]
@@ -63,7 +63,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh idle \"$PPID\"",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/otty-state.sh\" idle \"$PPID\"",
             "timeout": 5
           }
         ]

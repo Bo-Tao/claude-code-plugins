@@ -1,9 +1,9 @@
 {
   "name": "caffeinate",
-  "version": "1.0.0",
-  "description": "Prevent Mac from sleeping while Claude Code is running",
+  "version": "1.0.1",
+  "description": "[Deprecated] Prevent Mac from sleeping while Claude Code is running. Superseded by Claude Code's built-in sleep inhibitor.",
   "author": {
     "name": "Botao"
   },
-  "keywords": ["macos", "sleep", "caffeinate", "utility"]
+  "keywords": ["macos", "sleep", "caffeinate", "utility", "deprecated"]
 }
